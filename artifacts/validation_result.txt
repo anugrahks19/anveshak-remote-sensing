@@ -1,0 +1,15 @@
+Validator command
+
+python validate_predictions.py predictions.csv --tiles test/tiles.csv --classes class_list.csv
+
+Result
+
+OK: 273161 rows, no errors. The file is valid.
+
+Verification context
+
+Checkpoint SHA-256
+3f6403f3d68f43676fd114298bc7918d98097b5bdaa7389d8a5a723a7a1db4e9
+
+Predictions CSV SHA-256
+5e763d6262760f2551cfe3406c9bf5318acee9097ae4754489cf4a731b5505f1

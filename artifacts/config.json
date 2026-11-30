@@ -1,0 +1,220 @@
+{
+  "architecture": "ResNet-18 GroupNorm, four-level FPN, class-agnostic dense boxes",
+  "weights_initialization": "random, no pretrained parameters",
+  "input_size": 640,
+  "inference_size": 640,
+  "base_train_steps": 11400,
+  "training_seed": 49,
+  "quality_refinement": true,
+  "class_slots": 50,
+  "active_classes": 40,
+  "inference_batch": 4,
+  "checkpoint_sha256": "3f6403f3d68f43676fd114298bc7918d98097b5bdaa7389d8a5a723a7a1db4e9",
+  "predictions_sha256": "5e763d6262760f2551cfe3406c9bf5318acee9097ae4754489cf4a731b5505f1",
+  "prediction_rows": 273161,
+  "unknown_rows": 9617,
+  "tiles_with_predictions": 1636,
+  "known_classes_emitted": 33,
+  "enrollment": [
+    {
+      "stage": "B",
+      "seconds": 143.89583770000172,
+      "new_feature_counts": [
+        233,
+        345,
+        356,
+        434,
+        249,
+        405,
+        520,
+        366,
+        403,
+        401
+      ],
+      "hard_negative_replay": false,
+      "matched_proposals": true,
+      "previous_sha256": "e7be4b24bb136a6baa425d304a7a63da10db9dc052b611978594ce4b6e77c15d"
+    }
+  ],
+  "policy": {
+    "known_quality": 0.3,
+    "known_confidence": 0.32,
+    "new_margin": 0.55,
+    "unknown_quality": 0.56,
+    "nms": 0.46,
+    "flip_vote": false,
+    "class_conflict": 0.8,
+    "average_boxes": true,
+    "known_quality_power": 1.7,
+    "unknown_novelty_power": 0.5,
+    "unknown_cap": 10
+  },
+  "policy_calibration": {
+    "selected": {
+      "index": 9,
+      "policy": {
+        "known_quality": 0.3,
+        "known_confidence": 0.32,
+        "new_margin": 0.55,
+        "unknown_quality": 0.56,
+        "nms": 0.46,
+        "flip_vote": false,
+        "class_conflict": 0.8,
+        "average_boxes": true,
+        "known_quality_power": 1.7,
+        "unknown_novelty_power": 0.5,
+        "unknown_cap": 10
+      },
+      "folds": [
+        {
+          "known_ap50": 0.05315590189764823,
+          "proxy_unknown_f1": 0.009433962264150943,
+          "new_class_ap50": 0.008333333333333333,
+          "new_class_precision": 0.005235602094240838,
+          "matched_unknown": 4,
+          "proxy_unknown_boxes": 21,
+          "proxy_unknown_precision": 0.0048367593712212815,
+          "proxy_unknown_recall": 0.19047619047619047,
+          "unknown_alerts": 827
+        },
+        {
+          "known_ap50": 0.055799733534132416,
+          "proxy_unknown_f1": 0.0,
+          "new_class_ap50": 0.02858979638058849,
+          "new_class_precision": 0.010752688172043012,
+          "matched_unknown": 0,
+          "proxy_unknown_boxes": 12,
+          "proxy_unknown_precision": 0.0,
+          "proxy_unknown_recall": 0.0,
+          "unknown_alerts": 820
+        }
+      ],
+      "mean_proxy": 0.008012012477339556
+    },
+    "baseline": {
+      "index": 0,
+      "policy": {
+        "known_quality": 0.3,
+        "known_confidence": 0.32,
+        "new_margin": 0.55,
+        "unknown_quality": 0.66,
+        "nms": 0.46,
+        "flip_vote": false,
+        "class_conflict": 0.8
+      },
+      "folds": [
+        {
+          "known_ap50": 0.05357543698436079,
+          "proxy_unknown_f1": 0.0076481835564053535,
+          "new_class_ap50": 0.013888888888888888,
+          "new_class_precision": 0.004975124378109453,
+          "matched_unknown": 2,
+          "proxy_unknown_boxes": 21,
+          "proxy_unknown_precision": 0.00398406374501992,
+          "proxy_unknown_recall": 0.09523809523809523,
+          "unknown_alerts": 502
+        },
+        {
+          "known_ap50": 0.055682978943437884,
+          "proxy_unknown_f1": 0.0,
+          "new_class_ap50": 0.020726226638783304,
+          "new_class_precision": 0.01225114854517611,
+          "matched_unknown": 0,
+          "proxy_unknown_boxes": 12,
+          "proxy_unknown_precision": 0.0,
+          "proxy_unknown_recall": 0.0,
+          "unknown_alerts": 476
+        }
+      ],
+      "mean_proxy": 0.006692756366771572
+    },
+    "best_without_vote": {
+      "index": 6,
+      "policy": {
+        "known_quality": 0.3,
+        "known_confidence": 0.32,
+        "new_margin": 0.55,
+        "unknown_quality": 0.56,
+        "nms": 0.46,
+        "flip_vote": false,
+        "class_conflict": 0.8,
+        "average_boxes": true,
+        "known_quality_power": 1.0,
+        "unknown_novelty_power": 0.5,
+        "unknown_cap": 10
+      },
+      "folds": [
+        {
+          "known_ap50": 0.0543227589307021,
+          "proxy_unknown_f1": 0.009467455621301775,
+          "new_class_ap50": 0.010416666666666666,
+          "new_class_precision": 0.005025125628140704,
+          "matched_unknown": 4,
+          "proxy_unknown_boxes": 21,
+          "proxy_unknown_precision": 0.0048543689320388345,
+          "proxy_unknown_recall": 0.19047619047619047,
+          "unknown_alerts": 824
+        },
+        {
+          "known_ap50": 0.05596261793876356,
+          "proxy_unknown_f1": 0.0,
+          "new_class_ap50": 0.0192634385816204,
+          "new_class_precision": 0.010736196319018405,
+          "matched_unknown": 0,
+          "proxy_unknown_boxes": 12,
+          "proxy_unknown_precision": 0.0,
+          "proxy_unknown_recall": 0.0,
+          "unknown_alerts": 817
+        }
+      ],
+      "mean_proxy": 0.008062338604988136
+    },
+    "best_windows": null,
+    "best_alternative": {
+      "index": 6,
+      "policy": {
+        "known_quality": 0.3,
+        "known_confidence": 0.32,
+        "new_margin": 0.55,
+        "unknown_quality": 0.56,
+        "nms": 0.46,
+        "flip_vote": false,
+        "class_conflict": 0.8,
+        "average_boxes": true,
+        "known_quality_power": 1.0,
+        "unknown_novelty_power": 0.5,
+        "unknown_cap": 10
+      },
+      "folds": [
+        {
+          "known_ap50": 0.0543227589307021,
+          "proxy_unknown_f1": 0.009467455621301775,
+          "new_class_ap50": 0.010416666666666666,
+          "new_class_precision": 0.005025125628140704,
+          "matched_unknown": 4,
+          "proxy_unknown_boxes": 21,
+          "proxy_unknown_precision": 0.0048543689320388345,
+          "proxy_unknown_recall": 0.19047619047619047,
+          "unknown_alerts": 824
+        },
+        {
+          "known_ap50": 0.05596261793876356,
+          "proxy_unknown_f1": 0.0,
+          "new_class_ap50": 0.0192634385816204,
+          "new_class_precision": 0.010736196319018405,
+          "matched_unknown": 0,
+          "proxy_unknown_boxes": 12,
+          "proxy_unknown_precision": 0.0,
+          "proxy_unknown_recall": 0.0,
+          "unknown_alerts": 817
+        }
+      ],
+      "mean_proxy": 0.008062338604988136
+    },
+    "partition": "calibration",
+    "tile_counts": [
+      100,
+      16
+    ]
+  }
+}
